@@ -8,3 +8,35 @@ wheels/
 
 # Virtual environments
 .venv
+
+# AI / agent tooling artifacts (keep local only)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+AGENTS.md
+GEMINI.md
+.codex/
+.gemini/
+.cursor/
+.cursorrules
+.cursorignore
+.github/muse-instructions.md
+.github/instructions/
+.copilot/
+.aider*
+aider.conf.yml
+.continue/
+.continueignore
+.windsurf/
+.opencode/
+opencode.json
+opencode.jsonc
+.agents/
+.muse/
+.cline/
+.roo/
+.augment/
+.amazonq/
+.kiro/
+.trae/
+skills-lock.json
